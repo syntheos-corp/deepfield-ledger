@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "publishedAt": "2026-12-08T00:05:22Z",
+  "streams": [
+    {
+      "streamId": "commitments",
+      "headSeq": 27524,
+      "headHash": "b7a41c1dc78a851db35b5face2103db2a65dbcce342f612e61c9c2df6d203a85"
+    },
+    {
+      "streamId": "research",
+      "headSeq": 124,
+      "headHash": "fa3216d10e7a36fe267af9342ec92ce4508a97911096630cbf34742d116f7d3d"
+    }
+  ]
+}
